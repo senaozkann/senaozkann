@@ -1,0 +1,31 @@
+name: Generate snake animation
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # every day
+  workflow_dispatch:       # run manually from the Actions tab
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Generate snake SVG (blueprint blue)
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-blue.svg?color_snake=#1F6BFF&color_dots=#EEF4FF,#CFE0FF,#7FA8FF,#1F6BFF,#0A2A6B
+
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
