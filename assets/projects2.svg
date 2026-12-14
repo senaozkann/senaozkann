@@ -1,3 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="280" viewBox="0 0 860 280" role="img" aria-label="Animated tour of four projects: document AI, Face2Anime CycleGAN, smart city complaints and gold price forecasting">
+<defs>
+<pattern id="gp" width="20" height="20" patternUnits="userSpaceOnUse">
+<path d="M20 0H0V20" fill="none" stroke="#D6E4FF" stroke-width="1"/>
+</pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+<path d="M0 0L10 5L0 10z" fill="#1F6BFF"/>
+</marker>
+</defs>
+<rect width="860" height="280" rx="12" fill="#EEF4FF"/>
+<rect width="860" height="280" rx="12" fill="url(#gp)"/>
+<rect x=".5" y=".5" width="859" height="279" rx="12" fill="none" stroke="#B9CFFF"/>
+<g opacity="1">
+<animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0;0.245;0.25;1" values="1;1;0;0"/>
+<text x="40" y="38" font-family="Space Grotesk, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#0A2A6B">document-classification-ocr</text>
+<text x="820" y="38" text-anchor="end" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#0B4FD9" letter-spacing="1">01 / 04 · DOCUMENT AI</text>
+<text x="40" y="64" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" font-weight="700" fill="#1F6BFF" letter-spacing="1.2">INPUT</text>
+<text x="250" y="64" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" font-weight="700" fill="#1F6BFF" letter-spacing="1.2">OCR · TESSERACT</text>
+<text x="590" y="64" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" font-weight="700" fill="#1F6BFF" letter-spacing="1.2">CLASSIFY</text>
+<rect x="40" y="76" width="150" height="180" rx="4" fill="#fff" stroke="#0A2A6B" stroke-width="2"/>
+<rect x="52" y="90" width="62" height="11" rx="2" fill="#0A2A6B"/>
+<rect x="52" y="116" width="90" height="5" rx="2" fill="#C9D8F5"/>
+<rect x="52" y="128" width="80" height="5" rx="2" fill="#C9D8F5"/>
+<rect x="52" y="140" width="56" height="5" rx="2" fill="#C9D8F5"/>
+<rect x="52" y="162" width="70" height="5" rx="2" fill="#C9D8F5"/>
+<rect x="144" y="162" width="34" height="5" rx="2" fill="#C9D8F5"/>
+<rect x="52" y="180" width="70" height="5" rx="2" fill="#C9D8F5"/>
+<rect x="144" y="180" width="34" height="5" rx="2" fill="#C9D8F5"/>
+<rect x="52" y="198" width="70" height="5" rx="2" fill="#C9D8F5"/>
+<rect x="144" y="198" width="34" height="5" rx="2" fill="#C9D8F5"/>
+<rect x="120" y="228" width="58" height="13" rx="2" fill="#1F6BFF"/>
+<rect x="35" width="160" height="3" fill="#1F6BFF">
+<animate attributeName="y" dur="16s" repeatCount="indefinite" keyTimes="0.0;0.01;0.125;1.0" values="76;76;256;256"/>
+<animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0.0;0.0075;0.0125;0.125;0.1325;1.0" values="0;0;1;1;0;0"/>
+</rect>
+<rect x="48" y="86" width="70" height="19" fill="none" stroke="#1F6BFF" stroke-width="2" stroke-dasharray="5 3" opacity="0">
+<animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0.0;0.025;0.04;0.24;0.245;1.0" values="0;0;1;1;0;0"/>
+</rect>
+<rect x="48" y="156" width="134" height="56" fill="none" stroke="#1F6BFF" stroke-width="2" stroke-dasharray="5 3" opacity="0">
+<animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0.0;0.075;0.09;0.24;0.245;1.0" values="0;0;1;1;0;0"/>
+</rect>
+<rect x="116" y="224" width="66" height="21" fill="none" stroke="#1F6BFF" stroke-width="2" stroke-dasharray="5 3" opacity="0">
+<animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0.0;0.1125;0.1275;0.24;0.245;1.0" values="0;0;1;1;0;0"/>
+</rect>
+<path d="M200 165H240" stroke="#1F6BFF" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#ar)">
+<animate attributeName="stroke-dashoffset" values="8;0" dur="0.6s" repeatCount="indefinite"/>
+</path>
+<path d="M540 165H580" stroke="#1F6BFF" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#ar)">
+<animate attributeName="stroke-dashoffset" values="8;0" dur="0.6s" repeatCount="indefinite"/>
+</path>
+<rect x="250" y="76" width="280" height="180" rx="6" fill="#0A2A6B"/>
+<text x="266" y="106" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="12.5" font-weight="700" fill="#fff" opacity="0" xml:space="preserve">INVOICE  No 2014-118<animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0.0;0.03;0.045;0.24;0.245;1.0" values="0;0;1;1;0;0"/>
+</text>
+<text x="266" y="130" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="12.5" font-weight="400" fill="#CFE0FF" opacity="0" xml:space="preserve">Date     10.07.2014<animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0.0;0.05;0.065;0.24;0.245;1.0" values="0;0;1;1;0;0"/>
+</text>
+<text x="266" y="154" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="12.5" font-weight="400" fill="#CFE0FF" opacity="0" xml:space="preserve">Vendor   ACME Supply Ltd.<animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0.0;0.07;0.085;0.24;0.245;1.0" values="0;0;1;1;0;0"/>
+</text>
+<text x="266" y="178" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="12.5" font-weight="400" fill="#9DB8EA" opacity="0" xml:space="preserve">Item     Toner x4   96,00<animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0.0;0.09;0.105;0.24;0.245;1.0" values="0;0;1;1;0;0"/>
+</text>
+<text x="266" y="202" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="12.5" font-weight="700" fill="#4D9BFF" opacity="0" xml:space="preserve">TOTAL    EUR 150,00<animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0.0;0.115;0.13;0.24;0.245;1.0" values="0;0;1;1;0;0"/>
+</text>
+<text x="266" y="242" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10" fill="#7FA8E8" opacity="0">→ TF-IDF → Linear SVM<animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0.0;0.13;0.145;0.24;0.245;1.0" values="0;0;1;1;0;0"/>
+</text>
+<text x="590" y="96" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#0A2A6B">invoice</text>
+<rect x="672" y="86" width="120" height="11" rx="3" fill="#D6E4FF"/>
+<rect x="672" y="86" height="11" rx="3" fill="#1F6BFF">
+<animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0.0;0.125;0.155;1.0" values="0;0;113;113"/>
+</rect>
+<text x="590" y="124" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#0A2A6B">email</text>
+<rect x="672" y="114" width="120" height="11" rx="3" fill="#D6E4FF"/>
+<rect x="672" y="114" height="11" rx="3" fill="#9DB8EA">
+<animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0.0;0.125;0.155;1.0" values="0;0;4;4"/>
+</rect>
+<text x="590" y="152" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#0A2A6B">resume</text>
+<rect x="672" y="142" width="120" height="11" rx="3" fill="#D6E4FF"/>
+<rect x="672" y="142" height="11" rx="3" fill="#9DB8EA">
+<animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0.0;0.125;0.155;1.0" values="0;0;2;2"/>
+</rect>
+<text x="590" y="180" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#0A2A6B">scientific</text>
+<rect x="672" y="170" width="120" height="11" rx="3" fill="#D6E4FF"/>
+<rect x="672" y="170" height="11" rx="3" fill="#9DB8EA">
+<animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0.0;0.125;0.155;1.0" values="0;0;2;2"/>
+</rect>
+<g opacity="0">
+<animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0.0;0.165;0.18;0.24;0.245;1.0" values="0;0;1;1;0;0"/>
+<rect x="590" y="204" width="230" height="46" rx="8" fill="#0A2A6B"/>
+<circle cx="612" cy="227" r="9" fill="#1F6BFF"/>
+<path d="M607 227l4 4 7-8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="630" y="224" font-family="Space Grotesk, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#fff">Invoice · 94%</text>
+<text x="630" y="240" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="9.5" fill="#9DB8EA">total EUR 150,00</text>
+</g>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0;0.25;0.255;0.495;0.5;1" values="0;0;1;1;0;0"/>
 <text x="40" y="38" font-family="Space Grotesk, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#0A2A6B">Face2Anime-CycleGAN</text>
 <text x="820" y="38" text-anchor="end" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#0B4FD9" letter-spacing="1">02 / 04 · GENERATIVE AI</text>
 <text x="70" y="64" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" font-weight="700" fill="#1F6BFF" letter-spacing="1.2">REAL FACE</text>
