@@ -1,9 +1,9 @@
 <p align="center">
-<img src="./assets/banner.svg" alt="Sena Sultan Özkan — Computer Vision and AI Developer, Full-Stack" width="100%">
+<img src="./assets/banner.svg?v=2" alt="Sena Sultan Özkan — Computer Vision and AI Developer, Full-Stack" width="100%">
 </p>
 
 <p align="center">
-<img src="./assets/scan.svg" alt="Animated object detection scan" width="100%">
+<img src="./assets/scan.svg?v=2" alt="Animated object detection scan" width="100%">
 </p>
 
 Final-year Computer Engineering student at **Konya Technical University**, focused on **computer vision** and **document AI**. I build end-to-end systems, from data and model training to the app that serves them.
