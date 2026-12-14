@@ -1,5 +1,5 @@
 <p align="center">
-<img src="./assets/banner.svg?v=2" alt="Sena Sultan Özkan — Computer Vision and AI Developer, Full-Stack" width="100%">
+<img src="./assets/banner.svg?v=3" alt="Sena Sultan Özkan — Computer Vision and AI Developer, Full-Stack" width="100%">
 </p>
 
 <p align="center">
