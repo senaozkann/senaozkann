@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="64" viewBox="0 0 860 64" role="img" aria-label="05 Contribution graph">
+<defs>
+<pattern id="m" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#D6E4FF" stroke-width="1"/></pattern>
+<pattern id="M" width="100" height="100" patternUnits="userSpaceOnUse"><rect width="100" height="100" fill="url(#m)"/><path d="M100 0H0V100" fill="none" stroke="#BFD3FF" stroke-width="1"/></pattern>
+</defs>
+<rect width="860" height="64" rx="8" fill="#EEF4FF"/><rect width="860" height="64" rx="8" fill="url(#m)"/>
+<text x="24" y="40" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#1F6BFF">05</text>
+<text x="56" y="41" font-family="Space Grotesk, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#0A2A6B">Contribution graph</text>
+<path d="M24 56H836" stroke="#BFD3FF" stroke-width="2"/>
+<path d="M24 56H836" stroke="#1F6BFF" stroke-width="2" stroke-dasharray="812" stroke-dashoffset="812"><animate attributeName="stroke-dashoffset" from="812" to="0" dur="1.4s" fill="freeze"/></path>
+<text x="836" y="40" text-anchor="end" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="11" fill="#5A7BC0" letter-spacing="1">SEC. 05</text>
+</svg>
