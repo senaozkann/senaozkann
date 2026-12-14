@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<img src="./assets/scan.svg?v=2" alt="Animated object detection scan" width="100%">
+<img src="./assets/projects.svg" alt="Animated tour of five projects" width="100%">
 </p>
 
 Final-year Computer Engineering student at **Konya Technical University**, focused on **computer vision** and **document AI**. I build end-to-end systems, from data and model training to the app that serves them.
