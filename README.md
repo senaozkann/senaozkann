@@ -6,9 +6,12 @@
 <img src="./assets/scan.svg" alt="Animated object detection scan" width="100%">
 </p>
 
-I like turning messy real-world images into structured, useful data. I'm a final-year Computer Engineering student at **Konya Technical University**, and my graduation project reads real scanned documents with OCR, then tells you what each one is and what it says.
+Final-year Computer Engineering student at **Konya Technical University**, focused on **computer vision** and **document AI**. I build end-to-end systems, from data and model training to the app that serves them.
 
-I'm in **ASELSAN's EngineerHub** mentorship program, in the image processing group. Before that, I trained CycleGAN models during a volunteer AI internship at **Tarvina Software**, and completed Hepsiburada's **Yarınlara Söz** frontend program, so I can ship the web app around a model too.
+- **Graduation project:** OCR pipeline that classifies scanned documents and extracts their content
+- **ASELSAN EngineerHub:** image processing group
+- **Tarvina Software:** volunteer AI intern, trained CycleGAN models
+- **Hepsiburada Yarınlara Söz:** frontend development program
 
 <img src="./assets/h-tech.svg" alt="02 Tech stack" width="100%">
 
