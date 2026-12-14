@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="150" viewBox="0 0 860 150" role="img" aria-label="Let's build something that sees.">
+<defs>
+<pattern id="m" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#D6E4FF" stroke-width="1"/></pattern>
+<pattern id="M" width="100" height="100" patternUnits="userSpaceOnUse"><rect width="100" height="100" fill="url(#m)"/><path d="M100 0H0V100" fill="none" stroke="#BFD3FF" stroke-width="1"/></pattern>
+</defs>
+<rect width="860" height="150" rx="12" fill="#EEF4FF"/><rect width="860" height="150" rx="12" fill="url(#M)"/>
+<rect x=".5" y=".5" width="859" height="149" rx="12" fill="none" stroke="#B9CFFF"/>
+<path d="M10 24V10H24" fill="none" stroke="#1F6BFF" stroke-width="2"/><path d="M850 24V10H836" fill="none" stroke="#1F6BFF" stroke-width="2"/><path d="M10 126V140H24" fill="none" stroke="#1F6BFF" stroke-width="2"/><path d="M850 126V140H836" fill="none" stroke="#1F6BFF" stroke-width="2"/>
+<rect x="150" y="34" width="560" height="64" rx="10" fill="#0A2A6B"/>
+<text x="430" y="74" text-anchor="middle" font-family="Space Grotesk, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Let's build something that sees.</text>
+<text x="430" y="126" text-anchor="middle" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="11" fill="#1F6BFF" letter-spacing="2">END OF DRAWING · SHEET 1 / 1
+<animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></text>
+</svg>
