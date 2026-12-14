@@ -1,17 +1,5 @@
-<!-- Banner -->
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A2A6B,100:1F6BFF&height=190&section=header&animation=fadeIn&text=Sena%20Sultan%20%C3%96zkan&fontColor=FFFFFF&fontSize=52&fontAlignY=42&desc=Computer%20Vision%20and%20AI%20Developer%20%C2%B7%20Full-Stack&descSize=16&descAlignY=70" alt="Sena Sultan Özkan" width="100%">
-</p>
-
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3500&pause=900&color=1F6BFF&center=true&vCenter=true&width=620&lines=FIG.+01+%E2%80%94+PROFILE+%2F+SENAOZKANN;Computer+vision+%C2%B7+OCR+%C2%B7+Generative+models;Building+systems+that+see+and+understand" alt="typing">
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/KONYA,_TR-0A2A6B?style=flat-square" alt="Konya">
-<img src="https://img.shields.io/badge/KTUN_%C2%B7_CLASS_OF_2027-1F6BFF?style=flat-square" alt="KTUN 2027">
-<img src="https://img.shields.io/badge/ASELSAN_ENGINEERHUB-0B4FD9?style=flat-square" alt="ASELSAN EngineerHub">
-<img src="https://img.shields.io/badge/OPEN_TO_SUMMER_2027_INTERNSHIPS-CFE0FF?style=flat-square" alt="Open to summer 2027 internships">
+<img src="./assets/banner.svg" alt="Sena Sultan Özkan — Computer Vision and AI Developer, Full-Stack" width="100%">
 </p>
 
 <p align="center">
@@ -22,11 +10,7 @@ I like turning messy real-world images into structured, useful data. I'm a final
 
 I'm in **ASELSAN's EngineerHub** mentorship program, in the image processing group. Before that, I trained CycleGAN models during a volunteer AI internship at **Tarvina Software**, and completed Hepsiburada's **Yarınlara Söz** frontend program, so I can ship the web app around a model too.
 
-`INTERESTED IN →` defense tech · fintech · document AI
-
----
-
-### `02` Tech stack
+<img src="./assets/h-tech.svg" alt="02 Tech stack" width="100%">
 
 <p align="center">
 <img src="https://img.shields.io/badge/Python-0A2A6B?style=flat-square&logo=python&logoColor=4D9BFF" height="28"> <img src="https://img.shields.io/badge/PyTorch-0A2A6B?style=flat-square&logo=pytorch&logoColor=4D9BFF" height="28"> <img src="https://img.shields.io/badge/scikit--learn-0A2A6B?style=flat-square&logo=scikitlearn&logoColor=4D9BFF" height="28"> <img src="https://img.shields.io/badge/XGBoost-0A2A6B?style=flat-square" height="28"> <img src="https://img.shields.io/badge/Google_Colab-0A2A6B?style=flat-square&logo=googlecolab&logoColor=4D9BFF" height="28">
@@ -36,9 +20,7 @@ I'm in **ASELSAN's EngineerHub** mentorship program, in the image processing gro
 <img src="https://img.shields.io/badge/Vite-0A2A6B?style=flat-square&logo=vite&logoColor=4D9BFF" height="28"> <img src="https://img.shields.io/badge/Node.js-0A2A6B?style=flat-square&logo=nodedotjs&logoColor=4D9BFF" height="28"> <img src="https://img.shields.io/badge/Express-0A2A6B?style=flat-square&logo=express&logoColor=4D9BFF" height="28"> <img src="https://img.shields.io/badge/C%2FC++-0A2A6B?style=flat-square&logo=cplusplus&logoColor=4D9BFF" height="28"> <img src="https://img.shields.io/badge/Linux-0A2A6B?style=flat-square&logo=linux&logoColor=4D9BFF" height="28"> <img src="https://img.shields.io/badge/Git-0A2A6B?style=flat-square&logo=git&logoColor=4D9BFF" height="28">
 </p>
 
----
-
-### `03` Specialties
+<img src="./assets/h-specialties.svg" alt="03 Specialties" width="100%">
 
 <table>
 <tr>
@@ -51,9 +33,7 @@ I'm in **ASELSAN's EngineerHub** mentorship program, in the image processing gro
 </tr>
 </table>
 
----
-
-### `04` Selected work
+<img src="./assets/h-work.svg" alt="04 Selected work" width="100%">
 
 <table>
 <tr>
@@ -83,16 +63,12 @@ City issue reports auto-classified with NLP on a map.<br><br>
 </tr>
 </table>
 
----
-
-### `05` Contribution graph
+<img src="./assets/h-graph.svg" alt="05 Contribution graph" width="100%">
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/senaozkann/senaozkann/output/snake-blue.svg" alt="Snake eating my contribution graph" width="100%">
 </p>
 
----
-
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0A2A6B&height=90&section=footer&animation=twinkling&text=Let's%20build%20something%20that%20sees.&fontColor=FFFFFF&fontSize=24&fontAlignY=50" alt="Let's build something that sees." width="100%">
+<img src="./assets/footer.svg" alt="Let's build something that sees." width="100%">
 </p>
