@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A2A6B,100:1F6BFF&height=190&section=header&animation=fadeIn&text=Sena%20Sultan%20%C3%96zkan&fontColor=FFFFFF&fontSize=52&fontAlignY=42&desc=Computer%20Vision%20%26%20AI%20Developer%20%C2%B7%20Full-Stack&descSize=16&descAlignY=70" alt="Sena Sultan Özkan" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A2A6B,100:1F6BFF&height=190&section=header&animation=fadeIn&text=Sena%20Sultan%20%C3%96zkan&fontColor=FFFFFF&fontSize=52&fontAlignY=42&desc=Computer%20Vision%20and%20AI%20Developer%20%C2%B7%20Full-Stack&descSize=16&descAlignY=70" alt="Sena Sultan Özkan" width="100%">
 </p>
 
 <p align="center">
