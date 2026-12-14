@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<img src="./assets/projects.svg" alt="Animated tour of five projects" width="100%">
+<img src="./assets/projects2.svg" alt="Animated tour of four projects" width="100%">
 </p>
 
 Final-year Computer Engineering student at **Konya Technical University**, focused on **computer vision** and **document AI**. I build end-to-end systems, from data and model training to the app that serves them.
@@ -47,29 +47,20 @@ Reads scanned documents with OCR, classifies them and extracts their content. Gr
 <img src="https://img.shields.io/badge/Python-1F6BFF?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/Tesseract_OCR-0B4FD9?style=flat-square"> <img src="https://img.shields.io/badge/OpenCV-0B4FD9?style=flat-square&logo=opencv&logoColor=white"> <img src="https://img.shields.io/badge/scikit--learn-1F6BFF?style=flat-square&logo=scikitlearn&logoColor=white"> <img src="https://img.shields.io/badge/TF--IDF-0A2A6B?style=flat-square"> <img src="https://img.shields.io/badge/spaCy-0A2A6B?style=flat-square&logo=spacy&logoColor=white"> <img src="https://img.shields.io/badge/SymSpell-0A2A6B?style=flat-square"> <img src="https://img.shields.io/badge/Gradio-CFE0FF?style=flat-square&logo=gradio&logoColor=0A2A6B"> <img src="https://img.shields.io/badge/Colab-CFE0FF?style=flat-square&logo=googlecolab&logoColor=0A2A6B">
 </td>
 <td width="50%" valign="top">
-<h4><a href="https://github.com/03betulpehlivan/breast-cancer-histopathology-classification">breast-cancer-histopathology-classification</a></h4>
-Classifies breast cancer (IDC) histopathology images by fusing ViT, Swin and ConvNeXt features, with an SVM head and Grad-CAM explanations.<br>
-<sub>with <a href="https://github.com/03betulpehlivan">Betül Pehlivan</a></sub><br>
-<br>
-<img src="https://img.shields.io/badge/Python-1F6BFF?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/PyTorch-1F6BFF?style=flat-square&logo=pytorch&logoColor=white"> <img src="https://img.shields.io/badge/timm-0B4FD9?style=flat-square"> <img src="https://img.shields.io/badge/ViT-0B4FD9?style=flat-square"> <img src="https://img.shields.io/badge/Swin-0B4FD9?style=flat-square"> <img src="https://img.shields.io/badge/ConvNeXt-0B4FD9?style=flat-square"> <img src="https://img.shields.io/badge/SVM-0A2A6B?style=flat-square"> <img src="https://img.shields.io/badge/Grad--CAM-0A2A6B?style=flat-square"> <img src="https://img.shields.io/badge/OpenCV-0A2A6B?style=flat-square&logo=opencv&logoColor=white"> <img src="https://img.shields.io/badge/Streamlit-CFE0FF?style=flat-square&logo=streamlit&logoColor=0A2A6B">
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <h4><a href="https://github.com/senaozkann/Face2Anime-CycleGAN">Face2Anime-CycleGAN</a></h4>
 Turns real face photos into anime-style portraits with unpaired image-to-image translation.<br>
 <br>
 <img src="https://img.shields.io/badge/Python-1F6BFF?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/TensorFlow-1F6BFF?style=flat-square&logo=tensorflow&logoColor=white"> <img src="https://img.shields.io/badge/Keras-1F6BFF?style=flat-square&logo=keras&logoColor=white"> <img src="https://img.shields.io/badge/CycleGAN-0B4FD9?style=flat-square"> <img src="https://img.shields.io/badge/ResNet--9_Generator-0B4FD9?style=flat-square"> <img src="https://img.shields.io/badge/PatchGAN-0B4FD9?style=flat-square"> <img src="https://img.shields.io/badge/CUDA-0A2A6B?style=flat-square&logo=nvidia&logoColor=white">
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h4><a href="https://github.com/senaozkann/smart-city-complaint-system">smart-city-complaint-system</a></h4>
 Citizens report city issues with photo and location; Naive Bayes NLP auto-classifies them on a live map.<br>
 <br>
 <img src="https://img.shields.io/badge/React-CFE0FF?style=flat-square&logo=react&logoColor=0A2A6B"> <img src="https://img.shields.io/badge/Vite-CFE0FF?style=flat-square&logo=vite&logoColor=0A2A6B"> <img src="https://img.shields.io/badge/MUI-CFE0FF?style=flat-square&logo=mui&logoColor=0A2A6B"> <img src="https://img.shields.io/badge/Leaflet-CFE0FF?style=flat-square&logo=leaflet&logoColor=0A2A6B"> <img src="https://img.shields.io/badge/Node.js-1F6BFF?style=flat-square&logo=nodedotjs&logoColor=white"> <img src="https://img.shields.io/badge/Express-1F6BFF?style=flat-square&logo=express&logoColor=white"> <img src="https://img.shields.io/badge/Naive_Bayes-0B4FD9?style=flat-square"> <img src="https://img.shields.io/badge/RBAC-0A2A6B?style=flat-square">
 </td>
-</tr>
-<tr>
-<td width="100%" valign="top" colspan="2">
+<td width="50%" valign="top">
 <h4><a href="https://github.com/03betulpehlivan/turkey-gold-price-forecast">turkey-gold-price-forecast</a></h4>
 Forecasts physical gold prices in Turkey from USD/TRY, ounce prices and macro indicators.<br>
 <sub>with <a href="https://github.com/03betulpehlivan">Betül Pehlivan</a></sub><br>
