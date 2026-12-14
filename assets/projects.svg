@@ -1,0 +1,448 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="280" viewBox="0 0 860 280" role="img" aria-label="Animated tour of five projects: document AI, breast cancer histopathology, Face2Anime CycleGAN, smart city complaints and gold price forecasting">
+<defs>
+<pattern id="gp" width="20" height="20" patternUnits="userSpaceOnUse">
+<path d="M20 0H0V20" fill="none" stroke="#D6E4FF" stroke-width="1"/>
+</pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+<path d="M0 0L10 5L0 10z" fill="#1F6BFF"/>
+</marker>
+</defs>
+<rect width="860" height="280" rx="12" fill="#EEF4FF"/>
+<rect width="860" height="280" rx="12" fill="url(#gp)"/>
+<rect x=".5" y=".5" width="859" height="279" rx="12" fill="none" stroke="#B9CFFF"/>
+<g opacity="1">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0;0.195;0.2;1" values="1;1;0;0"/>
+<text x="40" y="38" font-family="Space Grotesk, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#0A2A6B">document-classification-ocr</text>
+<text x="820" y="38" text-anchor="end" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#0B4FD9" letter-spacing="1">01 / 05 · DOCUMENT AI</text>
+<text x="40" y="64" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" font-weight="700" fill="#1F6BFF" letter-spacing="1.2">INPUT</text>
+<text x="250" y="64" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" font-weight="700" fill="#1F6BFF" letter-spacing="1.2">OCR · TESSERACT</text>
+<text x="590" y="64" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" font-weight="700" fill="#1F6BFF" letter-spacing="1.2">CLASSIFY</text>
+<rect x="40" y="76" width="150" height="180" rx="4" fill="#fff" stroke="#0A2A6B" stroke-width="2"/>
+<rect x="52" y="90" width="62" height="11" rx="2" fill="#0A2A6B"/>
+<rect x="52" y="116" width="90" height="5" rx="2" fill="#C9D8F5"/>
+<rect x="52" y="128" width="80" height="5" rx="2" fill="#C9D8F5"/>
+<rect x="52" y="140" width="56" height="5" rx="2" fill="#C9D8F5"/>
+<rect x="52" y="162" width="70" height="5" rx="2" fill="#C9D8F5"/>
+<rect x="144" y="162" width="34" height="5" rx="2" fill="#C9D8F5"/>
+<rect x="52" y="180" width="70" height="5" rx="2" fill="#C9D8F5"/>
+<rect x="144" y="180" width="34" height="5" rx="2" fill="#C9D8F5"/>
+<rect x="52" y="198" width="70" height="5" rx="2" fill="#C9D8F5"/>
+<rect x="144" y="198" width="34" height="5" rx="2" fill="#C9D8F5"/>
+<rect x="120" y="228" width="58" height="13" rx="2" fill="#1F6BFF"/>
+<rect x="35" width="160" height="3" fill="#1F6BFF">
+<animate attributeName="y" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.008;0.1;1.0" values="76;76;256;256"/>
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.006;0.01;0.1;0.106;1.0" values="0;0;1;1;0;0"/>
+</rect>
+<rect x="48" y="86" width="70" height="19" fill="none" stroke="#1F6BFF" stroke-width="2" stroke-dasharray="5 3" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.02;0.032;0.192;0.196;1.0" values="0;0;1;1;0;0"/>
+</rect>
+<rect x="48" y="156" width="134" height="56" fill="none" stroke="#1F6BFF" stroke-width="2" stroke-dasharray="5 3" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.06;0.072;0.192;0.196;1.0" values="0;0;1;1;0;0"/>
+</rect>
+<rect x="116" y="224" width="66" height="21" fill="none" stroke="#1F6BFF" stroke-width="2" stroke-dasharray="5 3" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.09;0.102;0.192;0.196;1.0" values="0;0;1;1;0;0"/>
+</rect>
+<path d="M200 165H240" stroke="#1F6BFF" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#ar)">
+<animate attributeName="stroke-dashoffset" values="8;0" dur="0.6s" repeatCount="indefinite"/>
+</path>
+<path d="M540 165H580" stroke="#1F6BFF" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#ar)">
+<animate attributeName="stroke-dashoffset" values="8;0" dur="0.6s" repeatCount="indefinite"/>
+</path>
+<rect x="250" y="76" width="280" height="180" rx="6" fill="#0A2A6B"/>
+<text x="266" y="106" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="12.5" font-weight="700" fill="#fff" opacity="0" xml:space="preserve">INVOICE  No 2014-118<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.024;0.036;0.192;0.196;1.0" values="0;0;1;1;0;0"/>
+</text>
+<text x="266" y="130" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="12.5" font-weight="400" fill="#CFE0FF" opacity="0" xml:space="preserve">Date     10.07.2014<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.04;0.052;0.192;0.196;1.0" values="0;0;1;1;0;0"/>
+</text>
+<text x="266" y="154" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="12.5" font-weight="400" fill="#CFE0FF" opacity="0" xml:space="preserve">Vendor   ACME Supply Ltd.<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.056;0.068;0.192;0.196;1.0" values="0;0;1;1;0;0"/>
+</text>
+<text x="266" y="178" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="12.5" font-weight="400" fill="#9DB8EA" opacity="0" xml:space="preserve">Item     Toner x4   96,00<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.072;0.084;0.192;0.196;1.0" values="0;0;1;1;0;0"/>
+</text>
+<text x="266" y="202" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="12.5" font-weight="700" fill="#4D9BFF" opacity="0" xml:space="preserve">TOTAL    EUR 150,00<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.092;0.104;0.192;0.196;1.0" values="0;0;1;1;0;0"/>
+</text>
+<text x="266" y="242" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10" fill="#7FA8E8" opacity="0">→ TF-IDF → Linear SVM<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.104;0.116;0.192;0.196;1.0" values="0;0;1;1;0;0"/>
+</text>
+<text x="590" y="96" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#0A2A6B">invoice</text>
+<rect x="672" y="86" width="120" height="11" rx="3" fill="#D6E4FF"/>
+<rect x="672" y="86" height="11" rx="3" fill="#1F6BFF">
+<animate attributeName="width" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.1;0.124;1.0" values="0;0;113;113"/>
+</rect>
+<text x="590" y="124" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#0A2A6B">email</text>
+<rect x="672" y="114" width="120" height="11" rx="3" fill="#D6E4FF"/>
+<rect x="672" y="114" height="11" rx="3" fill="#9DB8EA">
+<animate attributeName="width" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.1;0.124;1.0" values="0;0;4;4"/>
+</rect>
+<text x="590" y="152" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#0A2A6B">resume</text>
+<rect x="672" y="142" width="120" height="11" rx="3" fill="#D6E4FF"/>
+<rect x="672" y="142" height="11" rx="3" fill="#9DB8EA">
+<animate attributeName="width" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.1;0.124;1.0" values="0;0;2;2"/>
+</rect>
+<text x="590" y="180" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#0A2A6B">scientific</text>
+<rect x="672" y="170" width="120" height="11" rx="3" fill="#D6E4FF"/>
+<rect x="672" y="170" height="11" rx="3" fill="#9DB8EA">
+<animate attributeName="width" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.1;0.124;1.0" values="0;0;2;2"/>
+</rect>
+<g opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.132;0.144;0.192;0.196;1.0" values="0;0;1;1;0;0"/>
+<rect x="590" y="204" width="230" height="46" rx="8" fill="#0A2A6B"/>
+<circle cx="612" cy="227" r="9" fill="#1F6BFF"/>
+<path d="M607 227l4 4 7-8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="630" y="224" font-family="Space Grotesk, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#fff">Invoice · 94%</text>
+<text x="630" y="240" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="9.5" fill="#9DB8EA">total EUR 150,00</text>
+</g>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0;0.2;0.205;0.395;0.4;1" values="0;0;1;1;0;0"/>
+<text x="40" y="38" font-family="Space Grotesk, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#0A2A6B">breast-cancer-histopathology-classification</text>
+<text x="820" y="38" text-anchor="end" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#0B4FD9" letter-spacing="1">02 / 05 · MEDICAL IMAGING</text>
+<text x="40" y="64" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" font-weight="700" fill="#1F6BFF" letter-spacing="1.2">TISSUE PATCH</text>
+<text x="250" y="64" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" font-weight="700" fill="#1F6BFF" letter-spacing="1.2">FEATURE FUSION</text>
+<text x="590" y="64" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" font-weight="700" fill="#1F6BFF" letter-spacing="1.2">PREDICTION</text>
+<defs>
+<radialGradient id="cam">
+<stop offset="0" stop-color="#1F6BFF" stop-opacity=".75"/>
+<stop offset="1" stop-color="#1F6BFF" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="pc">
+<rect x="40" y="76" width="180" height="180" rx="8"/>
+</clipPath>
+</defs>
+<rect x="40" y="76" width="180" height="180" rx="8" fill="#fff" stroke="#0A2A6B" stroke-width="2"/>
+<g clip-path="url(#pc)">
+<circle cx="102" cy="110" r="5.6" fill="#0A2A6B" opacity=".8"/>
+<circle cx="181" cy="101" r="5.3" fill="#0B4FD9" opacity=".8"/>
+<circle cx="56" cy="155" r="3.3" fill="#0A2A6B" opacity=".8"/>
+<circle cx="138" cy="95" r="5.3" fill="#0B4FD9" opacity=".8"/>
+<circle cx="151" cy="179" r="3.2" fill="#C9D8F5" opacity=".8"/>
+<circle cx="58" cy="121" r="5.2" fill="#0B4FD9" opacity=".8"/>
+<circle cx="96" cy="109" r="3.5" fill="#9DB8EA" opacity=".8"/>
+<circle cx="140" cy="195" r="3.4" fill="#0B4FD9" opacity=".8"/>
+<circle cx="110" cy="174" r="3.3" fill="#0A2A6B" opacity=".8"/>
+<circle cx="149" cy="165" r="5.1" fill="#9DB8EA" opacity=".8"/>
+<circle cx="124" cy="234" r="4.4" fill="#0B4FD9" opacity=".8"/>
+<circle cx="177" cy="198" r="4.0" fill="#9DB8EA" opacity=".8"/>
+<circle cx="134" cy="226" r="5.9" fill="#9DB8EA" opacity=".8"/>
+<circle cx="147" cy="98" r="5.0" fill="#0B4FD9" opacity=".8"/>
+<circle cx="171" cy="110" r="5.0" fill="#0A2A6B" opacity=".8"/>
+<circle cx="204" cy="98" r="5.2" fill="#9DB8EA" opacity=".8"/>
+<circle cx="104" cy="142" r="5.0" fill="#C9D8F5" opacity=".8"/>
+<circle cx="61" cy="101" r="4.1" fill="#0A2A6B" opacity=".8"/>
+<circle cx="60" cy="198" r="5.6" fill="#C9D8F5" opacity=".8"/>
+<circle cx="96" cy="148" r="5.7" fill="#0A2A6B" opacity=".8"/>
+<circle cx="201" cy="143" r="5.4" fill="#C9D8F5" opacity=".8"/>
+<circle cx="59" cy="209" r="3.5" fill="#0B4FD9" opacity=".8"/>
+<circle cx="114" cy="233" r="5.0" fill="#0B4FD9" opacity=".8"/>
+<circle cx="122" cy="174" r="6.5" fill="#C9D8F5" opacity=".8"/>
+<circle cx="188" cy="131" r="4.7" fill="#9DB8EA" opacity=".8"/>
+<circle cx="159" cy="147" r="3.9" fill="#0A2A6B" opacity=".8"/>
+<circle cx="78" cy="123" r="3.9" fill="#C9D8F5" opacity=".8"/>
+<circle cx="183" cy="115" r="4.1" fill="#0B4FD9" opacity=".8"/>
+<circle cx="117" cy="145" r="5.3" fill="#0B4FD9" opacity=".8"/>
+<circle cx="160" cy="168" r="5.5" fill="#0A2A6B" opacity=".8"/>
+<circle cx="123" cy="225" r="6.8" fill="#C9D8F5" opacity=".8"/>
+<circle cx="114" cy="149" r="4.9" fill="#C9D8F5" opacity=".8"/>
+<circle cx="60" cy="97" r="3.8" fill="#0B4FD9" opacity=".8"/>
+<circle cx="68" cy="182" r="3.4" fill="#0B4FD9" opacity=".8"/>
+<circle cx="136" cy="238" r="5.5" fill="#0A2A6B" opacity=".8"/>
+<circle cx="190" cy="184" r="3.6" fill="#9DB8EA" opacity=".8"/>
+<circle cx="203" cy="182" r="4.9" fill="#0A2A6B" opacity=".8"/>
+<circle cx="186" cy="245" r="4.9" fill="#C9D8F5" opacity=".8"/>
+<circle cx="100" cy="109" r="6.0" fill="#9DB8EA" opacity=".8"/>
+<circle cx="127" cy="197" r="5.1" fill="#0B4FD9" opacity=".8"/>
+<circle cx="202" cy="171" r="3.6" fill="#0A2A6B" opacity=".8"/>
+<circle cx="171" cy="134" r="5.6" fill="#0A2A6B" opacity=".8"/>
+<circle cx="161" cy="128" r="4.5" fill="#0B4FD9" opacity=".8"/>
+<circle cx="107" cy="122" r="5.2" fill="#9DB8EA" opacity=".8"/>
+<circle cx="152" cy="184" r="6.2" fill="#0B4FD9" opacity=".8"/>
+<circle cx="179" cy="217" r="6.0" fill="#0B4FD9" opacity=".8"/>
+<circle cx="82" cy="165" r="5.9" fill="#0A2A6B" opacity=".8"/>
+<circle cx="176" cy="162" r="3.8" fill="#9DB8EA" opacity=".8"/>
+<circle cx="122" cy="236" r="7.0" fill="#9DB8EA" opacity=".8"/>
+<circle cx="63" cy="102" r="4.9" fill="#9DB8EA" opacity=".8"/>
+<circle cx="83" cy="186" r="6.6" fill="#0A2A6B" opacity=".8"/>
+<circle cx="127" cy="190" r="6.2" fill="#0A2A6B" opacity=".8"/>
+<circle cx="184" cy="105" r="4.6" fill="#0B4FD9" opacity=".8"/>
+<circle cx="126" cy="115" r="6.2" fill="#9DB8EA" opacity=".8"/>
+<circle cx="64" cy="237" r="5.9" fill="#C9D8F5" opacity=".8"/>
+<circle cx="114" cy="237" r="5.9" fill="#0B4FD9" opacity=".8"/>
+<circle cx="209" cy="90" r="5.4" fill="#C9D8F5" opacity=".8"/>
+<circle cx="179" cy="109" r="6.3" fill="#C9D8F5" opacity=".8"/>
+<circle cx="155" cy="142" r="5.2" fill="#0B4FD9" opacity=".8"/>
+<circle cx="53" cy="214" r="5.9" fill="#0A2A6B" opacity=".8"/>
+<circle cx="134" cy="235" r="4.7" fill="#0B4FD9" opacity=".8"/>
+<circle cx="182" cy="120" r="4.0" fill="#9DB8EA" opacity=".8"/>
+<circle cx="130" cy="208" r="4.3" fill="#C9D8F5" opacity=".8"/>
+<circle cx="183" cy="96" r="6.0" fill="#C9D8F5" opacity=".8"/>
+<circle cx="156" cy="216" r="5.1" fill="#0B4FD9" opacity=".8"/>
+<circle cx="135" cy="170" r="3.1" fill="#C9D8F5" opacity=".8"/>
+<circle cx="174" cy="183" r="6.1" fill="#0B4FD9" opacity=".8"/>
+<circle cx="78" cy="162" r="5.9" fill="#0A2A6B" opacity=".8"/>
+<circle cx="102" cy="169" r="5.2" fill="#0A2A6B" opacity=".8"/>
+<circle cx="191" cy="95" r="3.8" fill="#0A2A6B" opacity=".8"/>
+</g>
+<rect x="40" y="76" width="60" height="60" fill="none" stroke="#1F6BFF" stroke-width="2" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.212;0.216;0.222;0.226;1.0" values="0;0;1;1;0;0"/>
+</rect>
+<rect x="100" y="76" width="60" height="60" fill="none" stroke="#1F6BFF" stroke-width="2" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.219;0.223;0.229;0.233;1.0" values="0;0;1;1;0;0"/>
+</rect>
+<rect x="160" y="76" width="60" height="60" fill="none" stroke="#1F6BFF" stroke-width="2" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.226;0.23;0.236;0.24;1.0" values="0;0;1;1;0;0"/>
+</rect>
+<rect x="40" y="136" width="60" height="60" fill="none" stroke="#1F6BFF" stroke-width="2" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.233;0.237;0.243;0.247;1.0" values="0;0;1;1;0;0"/>
+</rect>
+<rect x="100" y="136" width="60" height="60" fill="none" stroke="#1F6BFF" stroke-width="2" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.24;0.244;0.25;0.254;1.0" values="0;0;1;1;0;0"/>
+</rect>
+<rect x="160" y="136" width="60" height="60" fill="none" stroke="#1F6BFF" stroke-width="2" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.247;0.251;0.257;0.261;1.0" values="0;0;1;1;0;0"/>
+</rect>
+<rect x="40" y="196" width="60" height="60" fill="none" stroke="#1F6BFF" stroke-width="2" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.254;0.258;0.264;0.268;1.0" values="0;0;1;1;0;0"/>
+</rect>
+<rect x="100" y="196" width="60" height="60" fill="none" stroke="#1F6BFF" stroke-width="2" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.261;0.265;0.271;0.275;1.0" values="0;0;1;1;0;0"/>
+</rect>
+<rect x="160" y="196" width="60" height="60" fill="none" stroke="#1F6BFF" stroke-width="2" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.268;0.272;0.278;0.282;1.0" values="0;0;1;1;0;0"/>
+</rect>
+<circle cx="158" cy="146" r="62" fill="url(#cam)" clip-path="url(#pc)" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.324;0.336;0.392;0.396;1.0" values="0;0;1;1;0;0"/>
+</circle>
+<text x="212" y="246" text-anchor="end" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="9.5" font-weight="700" fill="#0A2A6B" opacity="0">Grad-CAM<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.328;0.34;0.392;0.396;1.0" values="0;0;1;1;0;0"/>
+</text>
+<path d="M228 165H248" stroke="#1F6BFF" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#ar)">
+<animate attributeName="stroke-dashoffset" values="8;0" dur="0.6s" repeatCount="indefinite"/>
+</path>
+<g opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.26;0.272;0.392;0.396;1.0" values="0;0;1;1;0;0"/>
+<rect x="258" y="86" width="130" height="32" rx="6" fill="#0A2A6B"/>
+<text x="323" y="107" text-anchor="middle" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="11.5" font-weight="700" fill="#fff">ViT-Base</text>
+<path d="M388 102C420 102 420 165 450 165" fill="none" stroke="#1F6BFF" stroke-width="2"/>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.272;0.284;0.392;0.396;1.0" values="0;0;1;1;0;0"/>
+<rect x="258" y="132" width="130" height="32" rx="6" fill="#0A2A6B"/>
+<text x="323" y="153" text-anchor="middle" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="11.5" font-weight="700" fill="#fff">Swin-Tiny</text>
+<path d="M388 148C420 148 420 165 450 165" fill="none" stroke="#1F6BFF" stroke-width="2"/>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.284;0.296;0.392;0.396;1.0" values="0;0;1;1;0;0"/>
+<rect x="258" y="178" width="130" height="32" rx="6" fill="#0A2A6B"/>
+<text x="323" y="199" text-anchor="middle" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="11.5" font-weight="700" fill="#fff">ConvNeXt-Tiny</text>
+<path d="M388 194C420 194 420 165 450 165" fill="none" stroke="#1F6BFF" stroke-width="2"/>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.3;0.312;0.392;0.396;1.0" values="0;0;1;1;0;0"/>
+<rect x="450" y="141" width="96" height="48" rx="6" fill="#fff" stroke="#1F6BFF" stroke-width="2"/>
+<text x="498" y="161" text-anchor="middle" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" font-weight="700" fill="#0A2A6B">fusion</text>
+<text x="498" y="177" text-anchor="middle" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10" fill="#0B4FD9">+ SVM</text>
+</g>
+<path d="M552 165H584" stroke="#1F6BFF" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#ar)">
+<animate attributeName="stroke-dashoffset" values="8;0" dur="0.6s" repeatCount="indefinite"/>
+</path>
+<text x="590" y="106" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#0A2A6B">IDC positive</text>
+<rect x="690" y="96" width="120" height="11" rx="3" fill="#D6E4FF"/>
+<rect x="690" y="96" height="11" rx="3" fill="#1F6BFF">
+<animate attributeName="width" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.31;0.332;1.0" values="0;0;109;109"/>
+</rect>
+<text x="590" y="140" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#0A2A6B">IDC negative</text>
+<rect x="690" y="130" width="120" height="11" rx="3" fill="#D6E4FF"/>
+<rect x="690" y="130" height="11" rx="3" fill="#9DB8EA">
+<animate attributeName="width" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.31;0.332;1.0" values="0;0;11;11"/>
+</rect>
+<g opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.336;0.348;0.392;0.396;1.0" values="0;0;1;1;0;0"/>
+<rect x="590" y="190" width="230" height="46" rx="8" fill="#0A2A6B"/>
+<circle cx="612" cy="213" r="9" fill="#1F6BFF"/>
+<path d="M607 213l4 4 7-8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="630" y="210" font-family="Space Grotesk, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#fff">IDC detected · 91%</text>
+<text x="630" y="226" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="9.5" fill="#9DB8EA">ViT + Swin + ConvNeXt</text>
+</g>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0;0.4;0.405;0.595;0.6;1" values="0;0;1;1;0;0"/>
+<text x="40" y="38" font-family="Space Grotesk, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#0A2A6B">Face2Anime-CycleGAN</text>
+<text x="820" y="38" text-anchor="end" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#0B4FD9" letter-spacing="1">03 / 05 · GENERATIVE AI</text>
+<text x="70" y="64" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" font-weight="700" fill="#1F6BFF" letter-spacing="1.2">REAL FACE</text>
+<text x="345" y="64" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" font-weight="700" fill="#1F6BFF" letter-spacing="1.2">CYCLEGAN</text>
+<text x="640" y="64" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" font-weight="700" fill="#1F6BFF" letter-spacing="1.2">ANIME PORTRAIT</text>
+<g fill="none" stroke="#0A2A6B" stroke-width="2.5" stroke-linecap="round">
+<path d="M82 140q48-50 96 0" stroke="#0A2A6B" fill="#0A2A6B"/>
+<ellipse cx="130" cy="170" rx="46" ry="56" fill="#fff"/>
+<circle cx="114" cy="162" r="3.5" fill="#0A2A6B"/>
+<circle cx="146" cy="162" r="3.5" fill="#0A2A6B"/>
+<path d="M130 170v12"/>
+<path d="M118 196q12 8 24 0" stroke="#1F6BFF"/>
+</g>
+<rect x="70" width="120" height="3" fill="#1F6BFF">
+<animate attributeName="y" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.41;0.47;1.0" values="100;100;230;230"/>
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.408;0.412;0.47;0.476;1.0" values="0;0;1;1;0;0"/>
+</rect>
+<path d="M200 165H300" stroke="#1F6BFF" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#ar)">
+<animate attributeName="stroke-dashoffset" values="8;0" dur="0.6s" repeatCount="indefinite"/>
+</path>
+<g opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.44;0.452;0.592;0.596;1.0" values="0;0;1;1;0;0"/>
+<rect x="310" y="120" width="190" height="90" rx="8" fill="#0A2A6B"/>
+<text x="405" y="150" text-anchor="middle" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#fff">ResNet-9 Generator</text>
+<text x="405" y="170" text-anchor="middle" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10" fill="#9DB8EA">PatchGAN discriminator</text>
+<text x="405" y="192" text-anchor="middle" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10" fill="#4D9BFF">cycle loss λ=10 · identity λ=5</text>
+</g>
+<path d="M340 228q65 30 130 0" fill="none" stroke="#1F6BFF" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ar)" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.464;0.476;0.592;0.596;1.0" values="0;0;1;1;0;0"/>
+<animate attributeName="stroke-dashoffset" values="18;0" dur="1s" repeatCount="indefinite"/>
+</path>
+<text x="405" y="256" text-anchor="middle" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="9.5" fill="#0B4FD9" opacity="0">unpaired training<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.468;0.48;0.592;0.596;1.0" values="0;0;1;1;0;0"/>
+</text>
+<path d="M510 165H610" stroke="#1F6BFF" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#ar)">
+<animate attributeName="stroke-dashoffset" values="8;0" dur="0.6s" repeatCount="indefinite"/>
+</path>
+<g opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.49;0.502;0.592;0.596;1.0" values="0;0;1;1;0;0"/>
+<path d="M650 210C638 150 660 108 700 108C740 108 762 150 750 210z" fill="#1F6BFF"/>
+<ellipse cx="700" cy="176" rx="42" ry="48" fill="#fff" stroke="#0A2A6B" stroke-width="2.5"/>
+<path d="M654 166Q656 118 700 116Q744 118 746 166L734 150L724 166L712 146L700 164L688 146L676 166L666 150z" fill="#1F6BFF" stroke="#0A2A6B" stroke-width="1.5" stroke-linejoin="round"/>
+<ellipse cx="683" cy="180" rx="9" ry="12" fill="#0A2A6B"/>
+<ellipse cx="717" cy="180" rx="9" ry="12" fill="#0A2A6B"/>
+<circle cx="686" cy="175" r="3.5" fill="#fff"/>
+<circle cx="720" cy="175" r="3.5" fill="#fff"/>
+<path d="M694 204q6 5 12 0" fill="none" stroke="#1F6BFF" stroke-width="2" stroke-linecap="round"/>
+</g>
+<path d="M756 116l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#1F6BFF" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.5;0.508;0.58;0.59;1.0" values="0;0;1;1;0;0"/>
+</path>
+<path d="M638 202l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#1F6BFF" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.512;0.52;0.58;0.59;1.0" values="0;0;1;1;0;0"/>
+</path>
+<path d="M760 196l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#1F6BFF" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.524;0.532;0.58;0.59;1.0" values="0;0;1;1;0;0"/>
+</path>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0;0.6;0.605;0.795;0.8;1" values="0;0;1;1;0;0"/>
+<text x="40" y="38" font-family="Space Grotesk, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#0A2A6B">smart-city-complaint-system</text>
+<text x="820" y="38" text-anchor="end" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#0B4FD9" letter-spacing="1">04 / 05 · FULL-STACK + NLP</text>
+<text x="40" y="64" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" font-weight="700" fill="#1F6BFF" letter-spacing="1.2">LIVE MAP · LEAFLET</text>
+<text x="560" y="64" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" font-weight="700" fill="#1F6BFF" letter-spacing="1.2">NAIVE BAYES CLASSIFIER</text>
+<rect x="40" y="76" width="480" height="180" rx="8" fill="#fff" stroke="#0A2A6B" stroke-width="2"/>
+<g stroke="#C9D8F5" stroke-width="10" stroke-linecap="round" fill="none">
+<path d="M60 136H500"/>
+<path d="M60 206C200 196 300 226 500 196"/>
+<path d="M190 96V236"/>
+<path d="M380 96L340 236"/>
+</g>
+<g fill="#EEF4FF" stroke="#C9D8F5">
+<rect x="80" y="156" width="80" height="30" rx="4"/>
+<rect x="220" y="154" width="100" height="34" rx="4"/>
+<rect x="410" y="96" width="80" height="26" rx="4"/>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.62;0.632;0.792;0.796;1.0" values="0;0;1;1;0;0"/>
+<path d="M130 132c-12-14-12-30 0-30s12 16 0 30z" fill="#1F6BFF" stroke="#0A2A6B" stroke-width="1.5"/>
+<circle cx="130" cy="112" r="4" fill="#fff"/>
+<circle cx="130" cy="132" r="4" fill="none" stroke="#1F6BFF" stroke-width="2">
+<animate attributeName="r" values="4;16" dur="1.2s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="1;0" dur="1.2s" repeatCount="indefinite"/>
+</circle>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.636;0.648;0.792;0.796;1.0" values="0;0;1;1;0;0"/>
+<rect x="560" y="92" width="260" height="36" rx="6" fill="#0A2A6B"/>
+<text x="574" y="107" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="9.5" fill="#9DB8EA">"Yolda büyük çukur var"</text>
+<text x="574" y="121" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="11" font-weight="700" fill="#fff">→ Road damage</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.656;0.668;0.792;0.796;1.0" values="0;0;1;1;0;0"/>
+<path d="M300 202c-12-14-12-30 0-30s12 16 0 30z" fill="#1F6BFF" stroke="#0A2A6B" stroke-width="1.5"/>
+<circle cx="300" cy="182" r="4" fill="#fff"/>
+<circle cx="300" cy="202" r="4" fill="none" stroke="#1F6BFF" stroke-width="2">
+<animate attributeName="r" values="4;16" dur="1.2s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="1;0" dur="1.2s" repeatCount="indefinite"/>
+</circle>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.672;0.684;0.792;0.796;1.0" values="0;0;1;1;0;0"/>
+<rect x="560" y="138" width="260" height="36" rx="6" fill="#0A2A6B"/>
+<text x="574" y="153" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="9.5" fill="#9DB8EA">"Sokak lambası yanmıyor"</text>
+<text x="574" y="167" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="11" font-weight="700" fill="#fff">→ Street lighting</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.692;0.704;0.792;0.796;1.0" values="0;0;1;1;0;0"/>
+<path d="M440 188c-12-14-12-30 0-30s12 16 0 30z" fill="#1F6BFF" stroke="#0A2A6B" stroke-width="1.5"/>
+<circle cx="440" cy="168" r="4" fill="#fff"/>
+<circle cx="440" cy="188" r="4" fill="none" stroke="#1F6BFF" stroke-width="2">
+<animate attributeName="r" values="4;16" dur="1.2s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="1;0" dur="1.2s" repeatCount="indefinite"/>
+</circle>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.708;0.72;0.792;0.796;1.0" values="0;0;1;1;0;0"/>
+<rect x="560" y="184" width="260" height="36" rx="6" fill="#0A2A6B"/>
+<text x="574" y="199" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="9.5" fill="#9DB8EA">"Çöpler toplanmadı"</text>
+<text x="574" y="213" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="11" font-weight="700" fill="#fff">→ Waste</text>
+</g>
+<path d="M526 150H554" stroke="#1F6BFF" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#ar)">
+<animate attributeName="stroke-dashoffset" values="8;0" dur="0.6s" repeatCount="indefinite"/>
+</path>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0;0.8;0.805;0.995;1.0;1" values="0;0;1;1;0;0"/>
+<text x="40" y="38" font-family="Space Grotesk, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#0A2A6B">turkey-gold-price-forecast</text>
+<text x="820" y="38" text-anchor="end" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#0B4FD9" letter-spacing="1">05 / 05 · TIME SERIES</text>
+<text x="40" y="64" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" font-weight="700" fill="#1F6BFF" letter-spacing="1.2">GOLD PRICE (TRY) · HISTORY → FORECAST</text>
+<text x="640" y="64" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" font-weight="700" fill="#1F6BFF" letter-spacing="1.2">MODELS</text>
+<rect x="40" y="80" width="560" height="170" rx="8" fill="#fff" stroke="#0A2A6B" stroke-width="2"/>
+<path d="M50 122.5H590" stroke="#C9D8F5" stroke-dasharray="3 4"/>
+<path d="M50 165.0H590" stroke="#C9D8F5" stroke-dasharray="3 4"/>
+<path d="M50 207.5H590" stroke="#C9D8F5" stroke-dasharray="3 4"/>
+<path d="M54 207 L97 201 L139 204 L182 189 L224 192 L267 174 L309 180 L352 162 L394 153 L426 156" fill="none" stroke="#0A2A6B" stroke-width="3" stroke-linejoin="round" stroke-dasharray="600" stroke-dashoffset="600">
+<animate attributeName="stroke-dashoffset" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.808;0.88;1.0" values="600;600;0;0"/>
+</path>
+<path d="M426 147 L469 129 L512 117 L554 99 L554 153 L512 159 L469 159 L426 165Z" fill="#1F6BFF" fill-opacity=".14" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.884;0.896;0.992;0.996;1.0" values="0;0;1;1;0;0"/>
+</path>
+<path d="M426 156 L469 144 L512 138 L554 126" fill="none" stroke="#1F6BFF" stroke-width="3" stroke-dasharray="7 5" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.884;0.896;0.992;0.996;1.0" values="0;0;1;1;0;0"/>
+</path>
+<path d="M426 88V242" stroke="#0B4FD9" stroke-width="1.5" stroke-dasharray="2 3" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.88;0.892;0.992;0.996;1.0" values="0;0;1;1;0;0"/>
+</path>
+<text x="432" y="100" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="9.5" fill="#0B4FD9" opacity="0">forecast →<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.884;0.896;0.992;0.996;1.0" values="0;0;1;1;0;0"/>
+</text>
+<g opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.9;0.912;0.992;0.996;1.0" values="0;0;1;1;0;0"/>
+<rect x="640" y="90" width="180" height="32" rx="6" fill="#0A2A6B"/>
+<text x="730" y="111" text-anchor="middle" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#fff">XGBoost</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.912;0.924;0.992;0.996;1.0" values="0;0;1;1;0;0"/>
+<rect x="640" y="134" width="180" height="32" rx="6" fill="#0A2A6B"/>
+<text x="730" y="155" text-anchor="middle" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#fff">LSTM</text>
+</g>
+<text x="640" y="200" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="9.5" fill="#0B4FD9" opacity="0">inputs: USD/TRY · ounce · macro<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.92;0.932;0.992;0.996;1.0" values="0;0;1;1;0;0"/>
+</text>
+<text x="640" y="216" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="9.5" fill="#0B4FD9" opacity="0">metrics: MAE · RMSE · MAPE<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0.0;0.928;0.94;0.992;0.996;1.0" values="0;0;1;1;0;0"/>
+</text>
+</g>
+<rect x="393" y="264" width="10" height="4" rx="2" fill="#C9D8F5"/>
+<rect x="393" y="264" width="10" height="4" rx="2" fill="#1F6BFF" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0;0;0.2;0.2001;1" values="1;1;1;0;0" calcMode="discrete"/>
+</rect>
+<rect x="409" y="264" width="10" height="4" rx="2" fill="#C9D8F5"/>
+<rect x="409" y="264" width="10" height="4" rx="2" fill="#1F6BFF" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0;0.2;0.4;0.4001;1" values="0;1;1;0;0" calcMode="discrete"/>
+</rect>
+<rect x="425" y="264" width="10" height="4" rx="2" fill="#C9D8F5"/>
+<rect x="425" y="264" width="10" height="4" rx="2" fill="#1F6BFF" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0;0.4;0.6;0.6001;1" values="0;1;1;0;0" calcMode="discrete"/>
+</rect>
+<rect x="441" y="264" width="10" height="4" rx="2" fill="#C9D8F5"/>
+<rect x="441" y="264" width="10" height="4" rx="2" fill="#1F6BFF" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0;0.6;0.8;0.8001;1" values="0;1;1;0;0" calcMode="discrete"/>
+</rect>
+<rect x="457" y="264" width="10" height="4" rx="2" fill="#C9D8F5"/>
+<rect x="457" y="264" width="10" height="4" rx="2" fill="#1F6BFF" opacity="0">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0;0.8;1.0;1;1" values="0;1;1;0;0" calcMode="discrete"/>
+</rect>
+</svg>
