@@ -83,5 +83,6 @@ Forecasts physical gold prices in Turkey from USD/TRY, ounce prices and macro in
 </p>
 
 <p align="center">
-<img src="./assets/footer.svg" alt="Let's build something that sees." width="100%">
+<a href="https://www.linkedin.com/in/senaozzkn/"><img src="https://img.shields.io/badge/LinkedIn-0A2A6B?style=for-the-badge&logo=linkedin&logoColor=4D9BFF" alt="LinkedIn"></a>
+<a href="mailto:senaozzkn@gmail.com"><img src="https://img.shields.io/badge/Email-1F6BFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
